@@ -1,0 +1,302 @@
+
+/* ==========================================
+   PHISHGUARD AI - PROFESSIONAL SOC DASHBOARD
+   ========================================== */
+
+/* Font and global styling */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+    --background: #080e1a;
+    --surface: #101a2b;
+    --surface-light: #17243a;
+    --border: #25344c;
+    --text: #edf3fc;
+    --muted: #91a1b8;
+    --blue: #4d8dff;
+    --cyan: #22d3ee;
+    --green: #20c997;
+    --red: #ff647c;
+    --yellow: #f5b942;
+}
+
+html, body, [class*="css"] {
+    font-family: 'DM Sans', sans-serif;
+}
+
+.stApp {
+    background: var(--background);
+    color: var(--text);
+}
+
+/* Main content */
+
+.block-container {
+    max-width: 1450px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Headings */
+
+h1, h2, h3, h4 {
+    font-family: 'Space Grotesk', sans-serif !important;
+    color: var(--text) !important;
+    letter-spacing: -0.5px;
+}
+
+h1 {
+    font-size: 2.3rem !important;
+    font-weight: 700 !important;
+}
+
+h2 {
+    font-size: 1.6rem !important;
+    font-weight: 600 !important;
+}
+
+h3 {
+    font-size: 1.15rem !important;
+    font-weight: 600 !important;
+}
+
+p, label, li {
+    color: #bdc9d9;
+    font-size: 0.94rem;
+    line-height: 1.65;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background: #0d1727;
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2 {
+    font-family: 'Space Grotesk', sans-serif !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+/* Sidebar navigation spacing */
+
+[data-testid="stSidebar"] .stRadio {
+    padding-top: 12px;
+}
+
+/* Hero section */
+
+.hero-card {
+    background:
+        radial-gradient(circle at 90% 20%, #214d83 0%, transparent 35%),
+        linear-gradient(120deg, #142640, #101a2b 70%);
+    border: 1px solid #294568;
+    border-radius: 18px;
+    padding: 30px;
+    margin: 12px 0 24px 0;
+}
+
+.hero-card h2 {
+    color: #ffffff !important;
+    font-size: 2rem !important;
+    margin-bottom: 8px;
+}
+
+.hero-card p {
+    color: #b7c9e0;
+    max-width: 650px;
+}
+
+.hero-label {
+    color: #72b5ff;
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* KPI cards */
+
+.kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    min-height: 125px;
+    transition: 0.2s ease;
+}
+
+.kpi-card:hover {
+    border-color: var(--blue);
+    transform: translateY(-2px);
+}
+
+.kpi-title {
+    color: var(--muted);
+    font-size: 0.83rem;
+    font-weight: 600;
+}
+
+.kpi-value {
+    color: #ffffff;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.kpi-icon {
+    font-size: 1.35rem;
+    float: right;
+}
+
+/* General panels */
+
+.panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+.panel-title {
+    color: #ffffff;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* Status labels */
+
+.status-danger {
+    color: #ff8295;
+    background: #3b1c2a;
+    border: 1px solid #773449;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.status-warning {
+    color: #ffd477;
+    background: #3b301b;
+    border: 1px solid #735725;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.status-success {
+    color: #66e6b5;
+    background: #12382f;
+    border: 1px solid #236d58;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+/* Buttons */
+
+.stButton > button,
+.stDownloadButton > button {
+    background: linear-gradient(100deg, #3479ed, #2861ce);
+    color: white !important;
+    border: 1px solid #4385ef;
+    border-radius: 9px;
+    min-height: 43px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background: #4385ef;
+    border-color: #70a5ff;
+    transform: translateY(-1px);
+}
+
+/* Inputs */
+
+.stTextArea textarea,
+.stTextInput input {
+    background: #0c1626 !important;
+    color: #edf3fc !important;
+    border: 1px solid #30435f !important;
+    border-radius: 10px !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 0.95rem !important;
+}
+
+.stTextArea textarea:focus,
+.stTextInput input:focus {
+    border-color: var(--blue) !important;
+    box-shadow: 0 0 0 1px var(--blue) !important;
+}
+
+/* Metrics */
+
+[data-testid="stMetric"] {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 16px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted) !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #ffffff !important;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Progress bar */
+
+.stProgress > div > div > div > div {
+    background: linear-gradient(90deg, #3479ed, #22d3ee);
+}
+
+/* Tables */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Alerts */
+
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* Dividers */
+
+hr {
+    border-color: var(--border) !important;
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+
+/* Footer */
+
+.footer {
+    color: #64748b;
+    font-size: 0.8rem;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid var(--border);
+    margin-top: 35px;
+}

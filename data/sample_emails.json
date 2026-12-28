@@ -1,0 +1,18 @@
+
+[
+    {
+        "name": "Phishing Email",
+        "category": "Phishing",
+        "email": "Subject: Urgent Account Suspension\n\nDear Customer,\n\nYour account will be permanently suspended unless you verify your identity immediately.\n\nClick here: http://192.0.2.10/login\n\nEnter your account password to restore access.\n\nRegards,\nSecurity Department"
+    },
+    {
+        "name": "Legitimate Email",
+        "category": "Legitimate",
+        "email": "Subject: Weekly Project Meeting\n\nHello Team,\n\nOur weekly project meeting is scheduled for Monday at 10 AM in the conference room.\n\nPlease bring your project updates.\n\nRegards,\nProject Manager"
+    },
+    {
+        "name": "Suspicious Payment Email",
+        "category": "Suspicious",
+        "email": "Subject: Payment Verification Required\n\nDear Customer,\n\nYour recent payment could not be processed. Please review the payment details and contact the official support team using the contact information already provided on the company website.\n\nRegards,\nBilling Department"
+    }
+]
